@@ -22,3 +22,16 @@ export function score(sums,cut) {
   const l = Math.round(1000*sums[cut]/sums.at(-1))
   return {left:(l/10).toFixed(1)+'%', right:((1000-l)/10).toFixed(1)+'%', points:Math.round(100-Math.abs(500-l)/5)}
 }
+
+export const textures = {
+  '西瓜':['juice','#ff3836','#ff7870','#fa393d','#ffb4ac','#60210d'],
+  '草莓':['juice','#ed1340','#ff6677','#ffcb32'],
+  '芒果':['juice','#ffb400','#ff7623','#ffcd32'],
+  '甜甜圈':['crisp','#f679ac','#5cd2bf','#fff0a1','#9a4223'],
+  '梨':['crisp','#a4cd03','#edfb6c','#82b216'],
+  '煎蛋':['soft','#ffad00','#fff','#ffcf07'],
+  '蜜桃':['juice','#ff98a6','#fa5573','#ffd0ab'],
+  '橙子':['juice','#ff9f0e','#ffbf1a','#ff7231'],
+  '牛角包':['crisp','#c86a18','#ffb632','#ffd579']
+}
+export const flow = {cutsPerDish:4,holdInterval:240,comboWindow:1900,charge:12,fever:8}
