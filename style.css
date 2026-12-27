@@ -16,7 +16,7 @@ header{width:90%;display:flex;justify-content:space-between;align-items:center}
 #sound{width:13cqw;height:13cqw;padding:2cqw;border-width:1cqw;box-shadow:0 1cqw #b96831}
 #sound svg{width:100%}
 [aria-pressed=true] .off,[aria-pressed=false] .on{display:none}
-h1{margin:2.5cqw 0 4cqw;display:flex;font-size:16.2cqw;line-height:1.2;filter:drop-shadow(0 1.2cqw var(--ink)) drop-shadow(0 1.6cqw #ff7956);position:relative}
+h1{margin:2.5cqw 0 4cqw;display:flex;font-size:15.3cqw;line-height:1.2;filter:drop-shadow(0 1.2cqw var(--ink)) drop-shadow(0 1.6cqw #ff7956);position:relative}
 h1 i{display:inline-block;position:relative;font-style:normal;color:#ffdb16;-webkit-text-stroke:2.9cqw var(--ink);paint-order:stroke fill;text-shadow:.36cqw 0 currentColor,-.36cqw 0 currentColor,0 .38cqw currentColor,0 -.38cqw currentColor}
 h1 i:first-child{transform:rotate(-14deg) translateY(1.5cqw);color:white}
 h1 i:nth-child(2){transform:rotate(-6deg);color:white}
@@ -40,7 +40,7 @@ h1:after{left:auto;right:-6%;transform:scaleX(-1) rotate(-37deg)}
 canvas{inset:0;height:100%;width:100%}
 .split canvas{transform:translateX(-5%) rotate(-4deg);transition:transform .35s cubic-bezier(.2,1.55,.45,1)}
 .split canvas+canvas{transform:translateX(5%) rotate(4deg)}
-#guide{height:85%;top:7.5%;left:0;filter:drop-shadow(0 0 .55cqw white);pointer-events:none}
+#guide{width:9.444%;height:85%;top:7.5%;left:0;filter:drop-shadow(0 0 .55cqw white);pointer-events:none}
 .share{bottom:14%;font:900 6.3cqw/1 Arial,sans-serif;padding:1.6cqw 3cqw;border-width:.9cqw;animation:pop .25s .14s both}
 #left{right:54%}#right{left:54%}
 @keyframes pop{from{transform:scale(.1)}to{transform:scale(1)}}

@@ -63,7 +63,7 @@ function showFood() {
   a.restore()
   sums = areas(a.getImageData(0,0,size,size))
   amplitude = size*scale*.39
-  guide.hidden = false
+  guide.removeAttribute('hidden')
   el('left').hidden = el('right').hidden = true
   el('round').textContent = '第 '+(round+1)+' / '+count+' 刀'
   el('dots').replaceChildren(...periods.map((_,i)=>{
@@ -80,7 +80,7 @@ function showFood() {
 function slice() {
   cancelAnimationFrame(frame)
   phase='result'
-  guide.hidden=true
+  guide.setAttribute('hidden','')
   // 使用最后绘制的切割位置，落刀与屏幕一致。
   b.drawImage(a.canvas,cut,0,size-cut,size,cut,0,size-cut,size)
   a.clearRect(cut,0,size-cut,size)
