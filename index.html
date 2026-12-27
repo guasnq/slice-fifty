@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffe99c">
+<title>一刀五五开</title>
+<meta name="description" content="看准时机切一刀，五次机会，挑战完美对半分！">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E🍉%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="picnic.webp" as="image">
+<script type="module" src="game.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="pill record"><svg viewBox="0 0 48 48" aria-hidden="true">
+      <g stroke="currentColor" stroke-linejoin="round" stroke-width="3" fill="#ffbc07">
+        <path d="M13 8H6C-1 8 3 24 16 25M35 8H42C49 8 45 24 32 25" fill="none" stroke-width="7"/>
+        <path d="M13 8H6C-1 8 3 24 16 25M35 8H42C49 8 45 24 32 25" fill="none" stroke="#ffbc07"/>
+        <path d="M10 5Q9 2 13 2H35Q39 2 38 5L36 18Q35 26 27 30V35L34 38Q38 44 34 45H14Q10 44 14 38L21 35V30Q13 26 12 18Z"/>
+      </g><path d="M16 7H31M16 11L17 18" fill="none" stroke="#fff597" stroke-width="4" stroke-linecap="round"/>
+    </svg>最佳 <span id="best">0</span></div>
+    <button id="sound" class="pill" aria-label="音效" aria-pressed="true">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M3 11H8L15 5Q18 3 18 7V25Q18 29 15 27L8 21H3Q1 21 1 19V13Q1 11 3 11"/>
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path class="on" d="M22 11Q27 16 22 21M26 6Q35 16 26 26"/><path class="off" d="M22 12L30 20M22 20L30 12"/></g></svg>
+    </button>
+  </header>
+  <h1 aria-label="一刀五五开"><i>一</i><i>刀</i><i>五</i><i>五</i><i>开</i></h1>
+  <div class="pill" id="round"></div><div id="dots" aria-hidden="true"></div>
+  <button id="plate" aria-label="切一刀" disabled>
+    <span id="food"><canvas></canvas><canvas></canvas></span>
+    <svg id="guide" viewBox="0 0 60 540" aria-hidden="true" hidden>
+      <path d="M10 10H50Q55 10 52 16L34 39Q30 44 26 39L8 16Q5 10 10 10" fill="#ff5846" stroke="#411812" stroke-width="6"/>
+      <g fill="none" stroke-linecap="round" stroke-dasharray="16 24"><path d="M30 60V520" stroke="#351713" stroke-width="17"/><path d="M30 60V520" stroke="white" stroke-width="9"/></g>
+    </svg>
+    <span class="pill share" id="left" hidden></span><span id="right" class="pill share" hidden></span>
+  </button>
+  <div class="pill" role="status" id="hint">准备开切…</div>
+  <button id="action" disabled>
+    <svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#471b10" stroke-width="4" stroke-linejoin="round">
+    <path d="M6 51L26 31L33 38L14 59Q6 65 6 51" fill="#ffedc4"/>
+    <path d="M19 34L54 3Q66 23 34 45Z" fill="white"/></g>
+    <path d="M7 12L14 19M22 5L25 12M3 26L11 28" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>
+    <span>切一刀</span>
+  </button>
+</main>
+</body></html>
