@@ -117,10 +117,10 @@ export function effects(canvas){
   }
   return {
     clear(){drops.length=strokes.length=0;ctx.clearRect(0,0,800,800)},
-    burst({x,y,angle},[kind,...colors],bonus,finish){
+    burst({x,y,angle},[kind,...colors],bonus,finish,extra=false){
       const time=performance.now()
       strokes.push({x,y,time,angle,bonus})
-      const n=reduced?4:(finish?48:23)+(bonus?19:0)
+      const n=extra?0:reduced?4:(finish?48:23)+(bonus?19:0)
       for(let i=0;i<n;i++){
         const a=rand(0,Math.PI*2)
         const dist=(reduced?60:rand(145,finish?500:390))
