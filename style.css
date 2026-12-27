@@ -36,7 +36,7 @@ h1:after{left:auto;right:-6%;transform:scaleX(-1) rotate(-37deg)}
 #plate:after{top:auto;left:auto;bottom:16%;right:6%;animation-delay:-1s}
 @keyframes twinkle{to{transform:scale(.72) rotate(12deg)}}
 #food,canvas,#guide,.share{position:absolute}
-#food{inset:0;filter:drop-shadow(.6cqw 2cqw .55cqw #a4502544)}
+#food{inset:0;overflow:hidden;filter:drop-shadow(.6cqw 2cqw .55cqw #a4502544)}
 canvas{inset:0;height:100%;width:100%}
 .split canvas{transform:translateX(-5%) rotate(-4deg);transition:transform .35s cubic-bezier(.2,1.55,.45,1)}
 .split canvas+canvas{transform:translateX(5%) rotate(4deg)}
