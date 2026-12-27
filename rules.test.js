@@ -24,3 +24,25 @@ test('每局五刀不重复，西瓜开局',()=>{
     assert.equal(entries[0].at(-1),'西瓜')
   }
 })
+
+import {whole,chop,aim} from './chop.js'
+const square=whole({width:800,height:800,data:new Uint8ClampedArray(800*800*4).fill(255)})
+function area(p){
+  return Math.abs(p.corners.reduce((sum,[x,y],i)=>{
+    const [u,v]=p.corners[(i+1)%p.corners.length]
+    return sum+x*v-y*u
+  },0))/2
+}
+test('连续横切、竖切、斜切后各块拼回原面积',()=>{
+  let parts=[square]
+  for(const angle of [0,Math.PI/2,Math.PI/4,Math.PI*.75]){
+    const first=parts.length
+    parts=chop(parts,400,400,angle)
+    assert.ok(parts.length>first)
+    assert.ok(Math.abs(parts.reduce((s,p)=>s+area(p),0)-640000)<.01)
+    assert.equal(parts.reduce((s,p)=>s+p.samples.length,0),square.samples.length)
+  }
+})
+test('盘边空刀自动吸附到食物',()=>{
+  assert.equal(aim([square],1000,1000,0).parts.length,2)
+})
